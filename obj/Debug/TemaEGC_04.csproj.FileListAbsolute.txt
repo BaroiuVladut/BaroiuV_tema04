@@ -1,0 +1,11 @@
+C:\Users\Vladut\Desktop\EGC\TemaEGC_04\bin\Debug\TemaEGC_04.exe.config
+C:\Users\Vladut\Desktop\EGC\TemaEGC_04\bin\Debug\TemaEGC_04.exe
+C:\Users\Vladut\Desktop\EGC\TemaEGC_04\bin\Debug\TemaEGC_04.pdb
+C:\Users\Vladut\Desktop\EGC\TemaEGC_04\bin\Debug\OpenTK.dll
+C:\Users\Vladut\Desktop\EGC\TemaEGC_04\bin\Debug\OpenTK.pdb
+C:\Users\Vladut\Desktop\EGC\TemaEGC_04\bin\Debug\OpenTK.xml
+C:\Users\Vladut\Desktop\EGC\TemaEGC_04\obj\Debug\TemaEGC_04.csproj.AssemblyReference.cache
+C:\Users\Vladut\Desktop\EGC\TemaEGC_04\obj\Debug\TemaEGC_04.csproj.CoreCompileInputs.cache
+C:\Users\Vladut\Desktop\EGC\TemaEGC_04\obj\Debug\TemaEGC_04.csproj.Up2Date
+C:\Users\Vladut\Desktop\EGC\TemaEGC_04\obj\Debug\TemaEGC_04.exe
+C:\Users\Vladut\Desktop\EGC\TemaEGC_04\obj\Debug\TemaEGC_04.pdb
